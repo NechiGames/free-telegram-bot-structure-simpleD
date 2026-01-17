@@ -17,7 +17,10 @@ Example
 def start(message):
     bot.send_message(message.chat.id, "<b>Help information</b>", parse_mode="HTML")
 
-bot.infinity_polling()
-
-
 """
+
+@bot.message_handler(commands=['start'])
+def start(message):
+    bot.send_message(message.chat.id, "<b>Добро пожаловать! Это бот</b>", parse_mode="HTML")
+
+bot.infinity_polling()
